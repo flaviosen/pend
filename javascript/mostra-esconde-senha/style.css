@@ -32,3 +32,12 @@ input {
    right: 5%;
     top: 25%;
 }
+
+@media (max-width: 768px) {
+    body {
+        background-color: red;
+    }
+    input {
+        width: 200px;
+    }
+}
